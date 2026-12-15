@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eason Chiang — 廣告設計</title>
+<meta name="description" content="Eason Chiang 廣告設計作品集：空間／3D、平面／2D、影像紀錄。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="./">Eason Chiang</a>
+  <nav>
+    <a href="#spatial">空間／3D</a>
+    <a href="#graphic">平面／2D</a>
+    <a href="#video">影像紀錄</a>
+    <a href="#contact">聯絡</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="hero-kicker">Portfolio</p>
+    <h1>Eason Chiang</h1>
+    <p class="hero-title">廣告設計</p>
+    <p class="hero-sub">空間／3D ・ 平面／2D ・ 影像紀錄</p>
+    <a class="hero-cta" href="#works">看作品</a>
+  </section>
+
+  <section id="works" class="works">
+    <h2>精選作品</h2>
+    <!-- 作品清單待 Wix 清點完成後填入 -->
+    <div class="grid" id="featured-grid"></div>
+  </section>
+
+  <section id="spatial" class="works">
+    <h2>空間／3D</h2>
+    <div class="grid" data-category="spatial"></div>
+  </section>
+
+  <section id="graphic" class="works">
+    <h2>平面／2D</h2>
+    <div class="grid" data-category="graphic"></div>
+  </section>
+
+  <section id="video" class="works">
+    <h2>影像紀錄</h2>
+    <div class="grid" data-category="video"></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>聯絡</h2>
+    <p>合作或洽詢，歡迎來信：</p>
+    <a class="contact-mail" href="mailto:easonlike@gmail.com">easonlike@gmail.com</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>© <span id="year"></span> Eason Chiang</p>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
